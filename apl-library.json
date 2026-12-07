@@ -1,0 +1,20 @@
+{
+  "name": "fb_idb",
+  "package": "fb-idb",
+  "version": "1.0.0",
+  "title": "مكتبة fb_idb — مكتبة Benchmarks للغة APL للغة APL",
+  "description": "مكتبة Benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة Benchmarks.",
+  "entry": "fb_idb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fb-idb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fb_idb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fb_idb"
+}
